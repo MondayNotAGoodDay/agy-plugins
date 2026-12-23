@@ -1,0 +1,62 @@
+{
+  "id": "matrix-zen-dark",
+  "label": "Matrix Zen",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D110F",
+    "foreground": "#DAE4DD",
+    "primary": "#5FD188",
+    "primaryForeground": "#09190F",
+    "codeForeground": "#82DFA3",
+    "sidebar": "#111714",
+    "card": "#151C18",
+    "homeGlow": "#5FD18824",
+    "border": "#43665047",
+    "cardBorder": "#4D755C57",
+    "link": "#73D4A8",
+    "success": "#63CF89",
+    "warning": "#D9B664",
+    "error": "#E5737D",
+    "sidebarStrong": "#0A0E0C",
+    "cardStrong": "#111814",
+    "borderStrong": "#58876A8F",
+    "cardBorderStrong": "#689E7CA6"
+  },
+  "syntax": {
+    "comment": "#6B8775",
+    "punctuation": "#839E8D",
+    "property": "#A6D4B7",
+    "keyword": "#6AD991",
+    "function": "#7ACCB8",
+    "string": "#A7D68B",
+    "number": "#93CFA8",
+    "constant": "#75D19B",
+    "className": "#87BFC9",
+    "operator": "#74BA8D",
+    "variable": "#DAE4DD",
+    "tag": "#6AD991",
+    "attrName": "#A0D1B2",
+    "attrValue": "#AED696",
+    "builtin": "#75C7B2",
+    "regex": "#D9C57C",
+    "inserted": "#63CF89",
+    "deleted": "#E5737D"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-matrix-zen-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/chat-matrix-zen-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.38
+    },
+    "chatColumn": {
+      "src": "assets/col-matrix-zen-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.45
+    }
+  }
+}

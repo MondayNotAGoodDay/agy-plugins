@@ -1,0 +1,15 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "matrix-themes",
+  "displayName": "Matrix Themes",
+  "description": "The Matrix (黑客帝国) theme collection: Cinema Teal, Zen Minimal, Classic Obsidian, Red/Blue Pill, and Zion CRT — paired Dark & Construct Light modes with animated SVG digital rain wallpapers.",
+  "logo": "assets/logo.svg",
+  "version": "1.0.0",
+  "author": {
+    "name": "MondayNotAGoodDay",
+    "url": "https://github.com/MondayNotAGoodDay"
+  },
+  "repository": "https://github.com/MondayNotAGoodDay/agy-plugins",
+  "license": "MIT",
+  "keywords": ["theme", "themes", "matrix", "dark", "light", "wallpaper"]
+}

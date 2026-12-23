@@ -1,0 +1,62 @@
+{
+  "id": "matrix-pills-dark",
+  "label": "Matrix Red/Blue Pill",
+  "mode": "dark",
+  "seeds": {
+    "background": "#07090D",
+    "foreground": "#E4E8F0",
+    "primary": "#00E03B",
+    "primaryForeground": "#031407",
+    "codeForeground": "#63EB8A",
+    "sidebar": "#0B0E14",
+    "card": "#11151E",
+    "homeGlow": "#00E03B24",
+    "border": "#3B465955",
+    "cardBorder": "#49576E66",
+    "link": "#5CAEFF",
+    "success": "#2EE66B",
+    "warning": "#F0C24D",
+    "error": "#FF5C75",
+    "sidebarStrong": "#05070A",
+    "cardStrong": "#0D1017",
+    "borderStrong": "#586A87A6",
+    "cardBorderStrong": "#6A7FA1B8"
+  },
+  "syntax": {
+    "comment": "#7B8599",
+    "punctuation": "#9BA5B8",
+    "property": "#9AC8FF",
+    "keyword": "#19E653",
+    "function": "#5CB2FF",
+    "string": "#EBD075",
+    "number": "#FF9678",
+    "constant": "#FF6B81",
+    "className": "#7CC4FF",
+    "operator": "#899AB5",
+    "variable": "#E4E8F0",
+    "tag": "#FF6B81",
+    "attrName": "#68E89A",
+    "attrValue": "#EBD075",
+    "builtin": "#5CDCE0",
+    "regex": "#FF8599",
+    "inserted": "#2EE66B",
+    "deleted": "#FF5C75"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-matrix-pills-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/chat-matrix-pills-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.38
+    },
+    "chatColumn": {
+      "src": "assets/col-matrix-pills-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.45
+    }
+  }
+}
